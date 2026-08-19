@@ -1,1 +1,4 @@
 hello hi guys
+git config --global user.email "mohit12486@gmail.com"
+git config --global user.name "Mohith"
+git config --list
